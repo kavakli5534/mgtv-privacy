@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M&amp;G TV Gizlilik Politikası</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; background: #08111f; color: #e8eef7; line-height: 1.65; }
+    main { max-width: 820px; margin: auto; padding: 40px 24px 72px; }
+    h1, h2 { color: #39c6ff; }
+    .date { color: #9aacbf; }
+    section { margin-top: 28px; }
+    a { color: #55d9bd; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>M&amp;G TV Gizlilik Politikası</h1>
+  <p class="date">Son güncelleme: 25 Ağustos 2026</p>
+  <p>M&amp;G TV, Google TV ve Android TV için kullanıcının kendi IPTV kaynaklarını oynatan bir istemcidir. Uygulama kanal, film veya dizi hizmeti sağlamaz.</p>
+
+  <section><h2>İşlenen veriler</h2><ul>
+    <li>IPTV sunucu adresi, kullanıcı adı, parola, M3U/XMLTV adresleri, kanal kataloğu, favoriler ve izleme geçmişi cihazdaki şifreli SQLCipher veritabanında tutulur.</li>
+    <li>IPTV istekleri doğrudan kullanıcının seçtiği sağlayıcıya gönderilir.</li>
+    <li>Deneme ve Premium doğrulaması için tek yönlü cihaz kimliği özeti, anonim oturum kimliği, paket/ürün kimliği ve Google Play satın alma tokenı Supabase doğrulama hizmetine gönderilir.</li>
+    <li>Ödeme kartı veya banka bilgileri M&amp;G TV tarafından görülmez ve saklanmaz; ödeme Google Play tarafından işlenir.</li>
+    <li>Reklam kimliği toplanmaz; kullanıcı verileri reklam veya satış amacıyla paylaşılmaz.</li>
+  </ul></section>
+
+  <section><h2>Saklama ve güvenlik</h2><p>Cihaz verileri Android Keystore ile korunan AES-256 anahtar ve SQLCipher kullanılarak şifrelenir. Premium hizmetindeki anonim kurulum ve satın alma kayıtları dolandırıcılığı önlemek, satın almayı geri yüklemek ve abonelik durumunu doğrulamak için gerektiği sürece saklanır.</p></section>
+
+  <section><h2>Silme ve kullanıcı seçenekleri</h2><p>Bir IPTV kaynağı silindiğinde ilgili katalog cihazdan silinir. Tüm yerel veriler Android ayarlarından uygulama verileri temizlenerek veya uygulama kaldırılarak silinebilir. Sunucudaki anonim Premium kaydının silinmesi veya gizlilik soruları için Google Play mağaza sayfasındaki geliştirici iletişim kanalını kullanabilirsiniz.</p></section>
+
+  <section><h2>Hizmet sağlayıcılar</h2><ul>
+    <li>Google Play: uygulama dağıtımı, satın alma ve abonelik yönetimi.</li>
+    <li>Supabase: anonim Premium oturumu, deneme süresi ve satın alma doğrulaması.</li>
+    <li>Kullanıcının seçtiği IPTV sağlayıcısı: oynatma listesi, yayın ve EPG içeriği.</li>
+  </ul></section>
+
+  <p>Bu politika uygulamanın veri davranışı değiştiğinde güncellenir.</p>
+</main>
+</body>
+</html>
