@@ -16,9 +16,13 @@ M&G TV, Google TV ve Android TV için kullanıcının kendi IPTV kaynaklarını 
 
 Cihaz verileri Android Keystore ile korunan AES-256 anahtar ve SQLCipher kullanılarak şifrelenir. Premium hizmetindeki anonim kurulum ve satın alma kayıtları dolandırıcılığı önlemek, satın almayı geri yüklemek ve abonelik durumunu doğrulamak için gerektiği sürece saklanır.
 
-## Silme ve kullanıcı seçenekleri
+## Veri silme talebi ve kullanıcı seçenekleri
 
-Bir IPTV kaynağı silindiğinde bu kaynağa ait indirilen katalog cihazdan silinir. Tüm yerel veriler Android ayarlarından uygulama verileri temizlenerek veya uygulama kaldırılarak silinebilir. Sunucudaki anonim Premium kurulum kaydının silinmesi veya gizlilikle ilgili sorular için Google Play mağaza sayfasındaki geliştirici iletişim kanalını kullanın.
+1. Belirli bir IPTV kaynağını ve ona ait kataloğu silmek için uygulamada Ayarlar > IPTV Kaynakları bölümünden kaynağı silin.
+2. Tüm yerel verileri silmek için Android ayarlarından M&G TV uygulama verilerini temizleyin veya uygulamayı kaldırın.
+3. Sunucudaki anonim Premium kurulum kaydının silinmesini istemek için M&G TV'nin Google Play mağaza sayfasındaki geliştirici iletişim adresine “M&G TV veri silme talebi” başlığıyla başvurun. Talebin doğru anonim kayıtla eşleştirilebilmesi için uygulamada gösterilen cihaz/kurulum kimliği özeti istenebilir; IPTV parolanızı veya Google Play satın alma tokenınızı göndermeyin.
+
+Talep doğrulandıktan sonra anonim Premium kurulum ilişkisi silinir. Satın alma, iade, dolandırıcılığı önleme veya yasal yükümlülükler için tutulması gereken işlem kayıtları yalnız gerekli oldukları süre boyunca saklanabilir. Google Play tarafından tutulan satın alma kayıtları Google'ın kendi saklama politikasına tabidir.
 
 ## Hizmet sağlayıcılar
 
